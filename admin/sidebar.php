@@ -1,0 +1,1 @@
+<aside class="sidebar"><h3>Admin Panel</h3><a href="dashboard.php">Dashboard</a><a href="manage_users.php">Manage Users</a><a href="manage_gigs.php">Manage Gigs</a><a href="manage_projects.php">Manage Projects</a><a href="manage_orders.php">Manage Orders</a><a href="../logout.php">Logout</a></aside>

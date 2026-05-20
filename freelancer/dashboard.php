@@ -1,0 +1,5 @@
+<?php $base_path='../'; include '../includes/header.php'; include '../includes/db.php'; include '../includes/functions.php'; requireRole('freelancer'); include '../includes/navbar.php'; $uid=$_SESSION['user_id']; $gigs=mysqli_fetch_assoc(mysqli_query($conn,"SELECT COUNT(*) total FROM gigs WHERE freelancer_id='$uid'"))['total']; $orders=mysqli_fetch_assoc(mysqli_query($conn,"SELECT COUNT(*) total FROM orders WHERE freelancer_id='$uid'"))['total']; ?>
+<section class="dashboard"><div class="container dash-layout"><?php include 'sidebar.php'; ?><main><div class="dash-header"><h1>Freelancer Dashboard</h1><a href="create_gig.php" class="primary-btn">Create Gig</a></div><div class="grid-3"><div class="stat-card"><p class="muted">My Gigs</p><h2><?php echo $gigs; ?></h2></div><div class="stat-card"><p class="muted">Orders</p><h2><?php echo $orders; ?></h2></div><div class="stat-card"><p class="muted">Profile</p><h2>Live</h2></div></div></main></div></section><?php include '../includes/footer.php'; ?>
+<a href="create_gig.php" class="primary-btn">
+    Create New Gig
+</a>

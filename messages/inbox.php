@@ -1,0 +1,2 @@
+<?php $base_path='../'; include '../includes/header.php'; include '../includes/db.php'; include '../includes/functions.php'; requireLogin(); include '../includes/navbar.php'; ?>
+<section class="section"><div class="container"><div class="card"><h1>Messages</h1><p class="muted">Chat module starter page. You can extend this with sender/receiver based live messages.</p><a href="chat.php" class="primary-btn" style="margin-top:15px">Open Demo Chat</a></div></div></section><?php include '../includes/footer.php'; ?>

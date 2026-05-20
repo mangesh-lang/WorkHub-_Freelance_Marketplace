@@ -1,0 +1,2 @@
+<?php $base_path='../'; include '../includes/header.php'; include '../includes/navbar.php'; ?>
+<section class="section"><div class="container"><div class="card"><h1>Checkout</h1><p class="muted">Payment gateway starter page. You can integrate Razorpay/Stripe here.</p><a href="payment_success.php" class="primary-btn">Mark Payment Success</a></div></div></section><?php include '../includes/footer.php'; ?>

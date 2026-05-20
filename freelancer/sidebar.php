@@ -1,0 +1,1 @@
+<aside class="sidebar"><h3>Freelancer Panel</h3><a href="dashboard.php">Dashboard</a><a href="create_gig.php">Create Gig</a><a href="my_gigs.php">My Gigs</a><a href="orders.php">Orders</a><a href="earnings.php">Earnings</a><a href="../messages/inbox.php">Messages</a><a href="../logout.php">Logout</a></aside>

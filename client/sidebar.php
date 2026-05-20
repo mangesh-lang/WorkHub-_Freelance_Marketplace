@@ -1,0 +1,1 @@
+<aside class="sidebar"><h3>Client Panel</h3><a href="dashboard.php">Dashboard</a><a href="post_project.php">Post Project</a><a href="my_projects.php">My Projects</a><a href="orders.php">Orders</a><a href="../messages/inbox.php">Messages</a><a href="../logout.php">Logout</a></aside>
